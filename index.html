@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Undangan Pembentukan Panitia HUT RI ke-81</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(#b30000,#fff);color:#333}
+#cover{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;text-align:center}
+button{padding:12px 24px;border:none;border-radius:30px;background:gold;font-weight:bold}
+section{max-width:800px;margin:auto;padding:24px;background:#fff8;border-radius:12px;margin-top:20px}
+.gallery img{width:48%;margin:1%}
+.fall{position:fixed;top:-20px;color:#ffd700;animation:f 10s linear infinite}
+@keyframes f{to{transform:translateY(110vh) rotate(360deg)}}
+</style></head><body>
+<div id='cover'><h1>Rapat Pembentukan Panitia HUT RI ke-81</h1>
+<p>Mari Bersama Menyukseskan Peringatan Hari Kemerdekaan Republik Indonesia</p>
+<p>Kepada: <b>Bapak/Ibu/Saudara/i</b></p>
+<button onclick="document.getElementById('isi').scrollIntoView({behavior:'smooth'})">Buka Undangan</button></div>
+<section id="isi">
+<h2>Detail Acara</h2>
+<p><b>Hari/Tanggal:</b> Selasa malam Rabu, 30 Juni 2026</p>
+<p><b>Waktu:</b> Ba'da Isya</p>
+<p><b>Tempat:</b> Majlis Taklim Nurul Fata</p>
+<p><b>Alamat:</b> Kp. Anamui RT 02/RW 03, Desa Suradita, Kecamatan Cisauk, Kabupaten Tangerang</p>
+<h3>Agenda</h3><ul><li>Pembentukan Panitia</li><li>Pembagian Tugas</li><li>Penyusunan Rencana Kegiatan</li><li>Doa Penutup</li></ul>
+<h3>Countdown</h3><div id=c></div>
+<h3>Galeri</h3><div class=gallery>
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Flag_of_Indonesia.svg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Flag_of_Indonesia.svg">
+</div>
+<p><a target="_blank" href="https://maps.google.com/?q=Majlis+Taklim+Nurul+Fata">Lihat Lokasi</a></p>
+<p><b>Terima kasih atas kehadiran dan partisipasi Bapak/Ibu/Saudara/i demi suksesnya HUT RI ke-81.</b></p>
+</section>
+<script>
+let t=new Date("2026-06-30T19:30:00");
+setInterval(()=>{let d=t-new Date();if(d<0)return c.innerHTML="Acara Dimulai";let s=Math.floor(d/1000),D=Math.floor(s/86400);s%=86400;let H=Math.floor(s/3600);s%=3600;let M=Math.floor(s/60),S=s%60;c.innerHTML=`${D} hari ${H} jam ${M} menit ${S} detik`;},1000);
+for(let i=0;i<25;i++){let e=document.createElement('div');e.className='fall';e.innerHTML='❀';e.style.left=Math.random()*100+'vw';e.style.animationDelay=(Math.random()*10)+'s';document.body.appendChild(e);}
+</script></body></html>
